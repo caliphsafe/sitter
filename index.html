@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Guardian Circle helps parents discover trusted local babysitters, book care, and pay securely." />
+  <title>Guardian Circle — Trusted Childcare, Close to Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Guardian Circle home">
+      <span class="brand-mark">GC</span>
+      <span>
+        <strong>Guardian Circle</strong>
+        <small>Care you can feel good about</small>
+      </span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="#sitters">Find a sitter</a>
+      <a href="#how">How it works</a>
+      <a href="#trust">Safety</a>
+      <a href="become-a-sitter.html">Become a sitter</a>
+    </nav>
+    <div class="header-actions">
+      <a class="text-button" href="login.html">Sign in</a>
+      <a class="button button-dark" href="#sitters">Find care</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Trusted childcare, right in your neighborhood</div>
+        <h1>Find a sitter who feels like part of the family.</h1>
+        <p>Browse verified local caregivers, compare experience and rates, and book care in one secure flow.</p>
+
+        <form class="hero-search" id="heroSearch">
+          <label>
+            <span>Where do you need care?</span>
+            <input type="text" id="locationInput" placeholder="City, neighborhood, or ZIP" value="New Bedford, MA" />
+          </label>
+          <label>
+            <span>When?</span>
+            <select id="dateInput">
+              <option>Today</option>
+              <option>Tomorrow</option>
+              <option>This weekend</option>
+              <option>Choose dates</option>
+            </select>
+          </label>
+          <label>
+            <span>Start time</span>
+            <select id="timeInput">
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option>Custom time</option>
+            </select>
+          </label>
+          <button class="button button-primary" type="submit">See available sitters</button>
+        </form>
+
+        <div class="hero-proof">
+          <div class="avatar-stack">
+            <span>JM</span><span>AK</span><span>ST</span><span>+2k</span>
+          </div>
+          <p><strong>4.9 average rating</strong><br>from verified family bookings</p>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Parent booking a trusted sitter">
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+        <div class="portrait-card">
+          <img src="assets/images/hero-family.svg" alt="Warm family and caregiver illustration" />
+        </div>
+        <div class="floating-card verified-card">
+          <span class="icon-circle">✓</span>
+          <div><strong>Identity verified</strong><small>Background check complete</small></div>
+        </div>
+        <div class="floating-card availability-card">
+          <span class="status-dot"></span>
+          <div><strong>14 sitters available</strong><small>within 5 miles tonight</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>Identity checks</span>
+      <span>Secure payments</span>
+      <span>Verified reviews</span>
+      <span>24/7 support</span>
+    </section>
+
+    <section class="discovery-section" id="sitters">
+      <div class="section-heading split-heading">
+        <div>
+          <div class="eyebrow">Available near you</div>
+          <h2>Care that fits your family.</h2>
+        </div>
+        <p>Every sitter profile highlights the details parents care about most—experience, reliability, safety credentials, availability, and reviews.</p>
+      </div>
+
+      <div class="discovery-layout">
+        <aside class="filter-panel" id="filterPanel">
+          <div class="filter-header">
+            <strong>Filters</strong>
+            <button id="clearFilters" class="link-button">Clear all</button>
+          </div>
+
+          <label class="search-field">
+            <span>Search</span>
+            <input id="sitterSearch" type="search" placeholder="Name, skill, language" />
+          </label>
+
+          <div class="filter-group">
+            <span>Availability</span>
+            <label><input type="checkbox" value="tonight" class="filter-check"> Tonight</label>
+            <label><input type="checkbox" value="weekend" class="filter-check"> This weekend</label>
+            <label><input type="checkbox" value="instant" class="filter-check"> Instant booking</label>
+          </div>
+
+          <div class="filter-group">
+            <span>Care experience</span>
+            <label><input type="checkbox" value="infants" class="filter-check"> Infants</label>
+            <label><input type="checkbox" value="toddlers" class="filter-check"> Toddlers</label>
+            <label><input type="checkbox" value="school-age" class="filter-check"> School age</label>
+            <label><input type="checkbox" value="special-needs" class="filter-check"> Special needs</label>
+          </div>
+
+          <div class="filter-group">
+            <span>Safety & skills</span>
+            <label><input type="checkbox" value="cpr" class="filter-check"> CPR certified</label>
+            <label><input type="checkbox" value="driver" class="filter-check"> Has transportation</label>
+            <label><input type="checkbox" value="pet-friendly" class="filter-check"> Pet friendly</label>
+            <label><input type="checkbox" value="multilingual" class="filter-check"> Multilingual</label>
+          </div>
+
+          <div class="filter-group">
+            <div class="range-label"><span>Maximum hourly rate</span><strong id="rateValue">$35</strong></div>
+            <input id="rateRange" type="range" min="18" max="45" value="35" />
+          </div>
+        </aside>
+
+        <div class="results-area">
+          <div class="results-toolbar">
+            <div><strong id="resultCount">6 sitters</strong><span> near New Bedford</span></div>
+            <select id="sortSelect" aria-label="Sort sitters">
+              <option value="recommended">Recommended</option>
+              <option value="rating">Highest rated</option>
+              <option value="price-low">Lowest price</option>
+              <option value="experience">Most experience</option>
+            </select>
+          </div>
+          <div class="sitter-grid" id="sitterGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-heading centered">
+        <div class="eyebrow">Simple from search to bedtime</div>
+        <h2>Book with confidence in four steps.</h2>
+      </div>
+      <div class="steps-grid">
+        <article><span>01</span><h3>Discover</h3><p>See trusted sitters nearby and filter by age experience, skills, availability, price, and more.</p></article>
+        <article><span>02</span><h3>Book</h3><p>Choose your date, time, children, and care instructions, then review a clear price breakdown.</p></article>
+        <article><span>03</span><h3>Check in</h3><p>The parent confirms arrival, the timer starts, and both sides have access to in-app communication.</p></article>
+        <article><span>04</span><h3>Complete</h3><p>When the parent leaves, both parties confirm completion and the sitter receives the remaining balance.</p></article>
+      </div>
+    </section>
+
+    <section class="trust-section" id="trust">
+      <div class="trust-copy">
+        <div class="eyebrow">Built around what parents worry about</div>
+        <h2>Trust is not a badge. It is the whole experience.</h2>
+        <p>Guardian Circle makes important safety information visible before a family books, and gives both sides clear expectations throughout every job.</p>
+        <div class="trust-list">
+          <div><span>✓</span><p><strong>Verified identity</strong><small>Government ID, selfie match, and contact verification.</small></p></div>
+          <div><span>✓</span><p><strong>Background screening</strong><small>Optional state and national checks managed through an approved provider.</small></p></div>
+          <div><span>✓</span><p><strong>Protected payments</strong><small>Clear booking charges and controlled payout timing.</small></p></div>
+          <div><span>✓</span><p><strong>Real booking reviews</strong><small>Only parents who completed a booking can leave a review.</small></p></div>
+        </div>
+      </div>
+      <div class="safety-panel">
+        <span class="safety-tag">Guardian Circle Safety Center</span>
+        <h3>Every booking keeps the essentials close.</h3>
+        <ul>
+          <li>Emergency contacts</li>
+          <li>Allergy and medical notes</li>
+          <li>Arrival and completion confirmation</li>
+          <li>In-app support and dispute reporting</li>
+          <li>Trusted contact check-ins</li>
+        </ul>
+        <a href="safety.html" class="button button-light">Explore safety features</a>
+      </div>
+    </section>
+
+    <section class="sitter-cta">
+      <div>
+        <div class="eyebrow">For caregivers</div>
+        <h2>Turn your experience into trusted local work.</h2>
+        <p>Create a complete profile, set your rates and availability, upload credentials, and start meeting families nearby.</p>
+      </div>
+      <a href="become-a-sitter.html" class="button button-primary">Start sitter onboarding</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-mark">GC</span>
+        <span><strong>Guardian Circle</strong><small>Care you can feel good about</small></span>
+      </a>
+      <p>A local childcare marketplace designed around trust, transparency, and simpler booking.</p>
+    </div>
+    <div><strong>Parents</strong><a href="#sitters">Find a sitter</a><a href="#how">How it works</a><a href="parent-dashboard.html">Parent dashboard</a></div>
+    <div><strong>Sitters</strong><a href="become-a-sitter.html">Join the network</a><a href="sitter-dashboard.html">Sitter dashboard</a><a href="safety.html">Safety standards</a></div>
+    <div><strong>Company</strong><a href="about.html">About</a><a href="support.html">Support</a><a href="terms.html">Terms</a></div>
+    <p class="footer-bottom">© 2026 Guardian Circle. Prototype marketplace experience.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

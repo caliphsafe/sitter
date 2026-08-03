@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Book a Sitter — Guardian Circle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">GC</span><span><strong>Guardian Circle</strong><small>Care you can feel good about</small></span></a><span class="status-badge">Secure booking</span></header>
+<main class="booking-page">
+<section class="form-card">
+<div class="eyebrow">Booking details</div><h2>Tell Maya about your care needs.</h2><p>Review the important details now so everyone arrives prepared.</p>
+<form id="bookingForm">
+<div class="form-grid">
+<div class="form-group"><label>Date</label><input type="date" required></div>
+<div class="form-group"><label>Start time</label><input type="time" value="18:00" required></div>
+<div class="form-group"><label>Estimated end time</label><input type="time" value="22:00" required></div>
+<div class="form-group"><label>Number of children</label><select><option>1 child</option><option>2 children</option><option>3 children</option><option>4+ children</option></select></div>
+<div class="form-group full"><label>Children's ages</label><input type="text" placeholder="Example: 2 years and 6 years"></div>
+<div class="form-group full"><label>Care address</label><input type="text" placeholder="Street address, city, state, ZIP" required></div>
+<div class="form-group"><label>Emergency contact</label><input type="text" placeholder="Full name"></div>
+<div class="form-group"><label>Emergency phone</label><input type="tel" placeholder="(555) 555-5555"></div>
+<div class="form-group full"><label>Allergies or medical needs</label><textarea rows="3" placeholder="Include medications, allergies, care plans, or anything the sitter must know."></textarea></div>
+<div class="form-group full"><label>Routine and house notes</label><textarea rows="4" placeholder="Bedtime, meals, screen time, pets, parking, entry instructions, and anything else that would help."></textarea></div>
+<div class="form-group full"><label><input type="checkbox" required> I agree that the booking details, payment terms, and cancellation policy are accurate.</label></div>
+</div>
+<div class="form-actions"><a href="index.html#sitters" class="button">Back to sitters</a><button class="button button-primary" type="submit">Continue to payment</button></div>
+</form>
+</section>
+<aside class="booking-summary">
+<div class="summary-sitter"><img src="assets/images/sitter-maya.svg" alt="Maya"><div><strong>Maya R.</strong><div class="location-line">★ 4.98 · 84 reviews</div><div class="location-line">CPR certified · Identity verified</div></div></div>
+<div class="price-lines">
+<div class="price-line"><span>4 hours × $24</span><strong>$96.00</strong></div>
+<div class="price-line"><span>Parent service fee</span><strong>$12.00</strong></div>
+<div class="price-line"><span>Due today</span><strong>$24.00</strong></div>
+<div class="price-line"><span>Due after completion</span><strong>$84.00</strong></div>
+<div class="price-line total"><span>Total</span><span>$108.00</span></div>
+</div>
+<div class="deposit-callout"><strong>How payment works</strong><br>Your initial payment secures the booking and includes the platform's booking fee. The remaining caregiver balance is released after both sides confirm the job is complete.</div>
+</aside>
+</main>
+<script>
+document.getElementById("bookingForm").addEventListener("submit",e=>{e.preventDefault();alert("Prototype complete. A production version would now open secure payment and create the booking.");});
+</script>
+</body></html>
